@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmic Runner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="hud">
+      <div class="group">
+        <span class="badge" id="scoreBadge">Score: 0</span>
+        <span class="badge" id="bestBadge">Best: 0</span>
+      </div>
+      <div class="group">
+        <span class="badge">Controls: WASD / Arrows • Space</span>
+      </div>
+    </div>
+    <canvas id="game" width="900" height="560"></canvas>
+    <div class="footer">
+      <span>Zap through the asteroid field and protect the galaxy.</span>
+      <button id="restartBtn">Restart Game</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
